@@ -1,0 +1,39 @@
+Brotli @ XXXX
+certifi @ XXXX
+chardet==5.2.0
+charset-normalizer @ XXXX
+filelock==3.14.0
+fsspec==2024.3.1
+ftfy==6.2.0
+huggingface-hub==0.23.0
+idna @ XXXX
+joblib==1.4.2
+mkl-fft @ XXXX
+mkl-random @ XXXX
+mkl-service==2.4.0
+numpy @ XXXX
+open-clip-torch==2.24.0
+packaging==24.0
+pandas==2.2.2
+pillow @ XXXX
+protobuf==5.26.1
+PySocks @ XXXX
+python-dateutil==2.9.0.post0
+pytz==2024.1
+PyYAML==6.0.1
+regex==2024.4.28
+requests @ XXXX
+safetensors==0.4.3
+scikit-learn==1.4.2
+scipy==1.13.0
+sentencepiece==0.2.0
+six==1.16.0
+threadpoolctl==3.5.0
+timm==0.9.16
+torch==1.12.1
+torchvision==0.13.1
+tqdm==4.66.4
+typing_extensions==4.11.0
+tzdata==2024.1
+urllib3 @ XXXX
+wcwidth==0.2.13
